@@ -451,6 +451,7 @@ footer {
 .delay-3 { transition-delay: 0.3s; }
 
 /* Responsive */
+/* Responsive */
 @media (max-width: 768px) {
     .hero {
         grid-template-columns: 1fr;
